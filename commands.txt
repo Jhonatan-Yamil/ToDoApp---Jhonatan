@@ -1,0 +1,21 @@
+# Install React Native CLI
+npm install -g react-native-cli
+
+# Create new project
+#npx react-native init TodoApp --version 0.76.0
+#En lugar de eso se coloca 
+npx create-expo-app@latest
+
+# Navigate into your project 
+cd TodoApp
+
+#Install Dependencies
+npm install
+
+# Run the Project 
+## IOS 
+npx pod-install
+npx react-native run-ioswher
+
+## Android
+npx react-native run-android
